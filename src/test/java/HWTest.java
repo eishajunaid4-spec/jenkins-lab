@@ -11,6 +11,6 @@ class HWTest {
 
     @Test
     void greetingContainsHello() {
-        assertTrue(HW.greeting().contains("Bye"));
+        assertTrue(HW.greeting().contains("Hello"));
     }
 }
